@@ -1,0 +1,15 @@
+""" Point representation: a couple (a 2D tuple) """
+
+def move(p,d):
+     """Points move in space"""
+     x, y = Point
+     dx, dy = d
+     return (x+dx, y+dy)
+
+if __name__ == "__main__":
+    p = (3,4)
+    v = (1,2)
+    res = move(p,v)
+    print(f"{p} + {v} = {res}")
+    
+    
